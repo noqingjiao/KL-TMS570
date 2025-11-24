@@ -1,0 +1,1419 @@
+******************************************************************************
+                  TI ARM Linker PC v20.2.7                     
+******************************************************************************
+>> Linked Wed Nov 19 18:38:52 2025
+
+OUTPUT FILE NAME:   <LC4357Project.out>
+ENTRY POINT SYMBOL: "_c_int00"  address: 08041824
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  STACKS                08000000   0000c800  00000000  0000c800  RW X
+  RAM                   0800c800   00019000  00004172  00014e8e  RW X
+  VECTORS               08025800   00000020  00000020  00000000     X
+  FLASH0                08025820   000347e0  0001d6cb  00017115  R  X
+
+
+SEGMENT ALLOCATION MAP
+
+run origin  load origin   length   init length attrs members
+----------  ----------- ---------- ----------- ----- -------
+0800c800    0800c800    00004178   00000000    rw-
+  0800c800    0800c800    00002676   00000000    rw- .bss
+  0800ee78    0800ee78    000012fc   00000000    rw- .data
+  08010178    08010178    00000800   00000000    rw- .sysmem
+08025800    08025800    0001d46b   0001d46b    r-x
+  08025800    08025800    00000020   00000020    r-x .intvecs
+  08025820    08025820    0001c3a0   0001c3a0    r-x .text
+  08041bc0    08041bc0    000010ab   000010ab    r-- .const
+08042c80    08042c80    00000280   00000280    r--
+  08042c80    08042c80    00000280   00000280    r-- .cinit
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.intvecs   0    08025800    00000020     
+                  08025800    00000020     HL_sys_intvecs.obj (.intvecs)
+
+.text      0    08025820    0001c3a0     
+                  08025820    00003aac     MrTmTc.obj (.text)
+                  080292cc    000024f8     MrAlg.obj (.text)
+                  0802b7c4    00002298     MrMode.obj (.text)
+                  0802da5c    00002104     1553B_test.obj (.text)
+                  0802fb60    00001ad8     MrMath.obj (.text)
+                  08031638    000014c0     main.obj (.text)
+                  08032af8    000011b0     mram_important_data.obj (.text)
+                  08033ca8    00000ffc     HL_sci.obj (.text)
+                  08034ca4    00000fac     rtsv7R4_A_be_v3D16_eabi.lib : _printfi.c.obj (.text:__TI_printfi)
+                  08035c50    00000f18     YHInlToFixDcm.obj (.text)
+                  08036b68    00000d68     mcu_update.obj (.text)
+                  080378d0    00000c34     tctm_data.obj (.text)
+                  08038504    00000bd0     HL_het.obj (.text)
+                  080390d4    000009b8     HL_pinmux.obj (.text)
+                  08039a8c    00000998     HL_system.obj (.text)
+                  0803a424    00000938     HL_sys_vim.obj (.text)
+                  0803ad5c    00000790     rtsv7R4_A_be_v3D16_eabi.lib : k_rem_pio2.c.obj (.text:__kernel_rem_pio2)
+                  0803b4ec    0000078c     HL_esm.obj (.text)
+                  0803bc78    0000069c     HL_rti.obj (.text)
+                  0803c314    00000540     xy_euart.obj (.text)
+                  0803c854    000004d4     rtsv7R4_A_be_v3D16_eabi.lib : s_cos.c.obj (.text:cos)
+                  0803cd28    000004d0                                 : s_sin.c.obj (.text:sin)
+                  0803d1f8    00000484     HL_gio.obj (.text)
+                  0803d67c    00000400     crc_check.obj (.text)
+                  0803da7c    000003c4     HL_sys_core.obj (.text)
+                  0803de40    0000033c     HL_sys_vim.obj (.text:retain)
+                  0803e17c    000002fc     HL_emif.obj (.text)
+                  0803e478    000002ec     rtsv7R4_A_be_v3D16_eabi.lib : e_fmod.c.obj (.text:fmod)
+                  0803e764    000002dc                                 : _printfi.c.obj (.text:_pconv_a)
+                  0803ea40    000002d4     sci_printf.obj (.text)
+                  0803ed14    000002b4     rtsv7R4_A_be_v3D16_eabi.lib : ull_div32.asm.obj (.text)
+                  0803efc8    00000298     MrDebug.obj (.text)
+                  0803f260    00000250     rtsv7R4_A_be_v3D16_eabi.lib : e_atan2.c.obj (.text:atan2)
+                  0803f4b0    00000248                                 : _printfi.c.obj (.text:_pconv_g)
+                  0803f6f8    000001f8                                 : s_atan.c.obj (.text:atan)
+                  0803f8f0    000001e8     MrMain.obj (.text)
+                  0803fad8    000001b0     HL_notification.obj (.text)
+                  0803fc88    00000198     rtsv7R4_A_be_v3D16_eabi.lib : memory.c.obj (.text:aligned_alloc)
+                  0803fe20    00000180                                 : memcpy32.asm.obj (.text)
+                  0803ffa0    00000178     HL_esm.obj (.text:retain)
+                  08040118    00000174     rtsv7R4_A_be_v3D16_eabi.lib : memory.c.obj (.text:free)
+                  0804028c    0000015c                                 : _printfi.c.obj (.text:_pconv_e)
+                  080403e8    00000144                                 : _printfi.c.obj (.text:fcvt)
+                  0804052c    0000013c                                 : s_floor.c.obj (.text:floor)
+                  08040668    00000134                                 : s_ceil.c.obj (.text:ceil)
+                  0804079c    00000130                                 : ti_fmax.c.obj (.text:fmin)
+                  080408cc    00000128                                 : ti_fmax.c.obj (.text:fmax)
+                  080409f4    00000120                                 : s_scalbn.c.obj (.text:scalbn)
+                  08040b14    00000115                                 : _printfi.c.obj (.text:_ltostr)
+                  08040c29    00000003     --HOLE-- [fill = 0]
+                  08040c2c    0000010c     rti_delay.obj (.text)
+                  08040d38    000000dc     rtsv7R4_A_be_v3D16_eabi.lib : s_modf.c.obj (.text:modf)
+                  08040e14    000000c8                                 : _printfi.c.obj (.text:_mcpy)
+                  08040edc    000000c4                                 : k_cos.c.obj (.text:__kernel_cos)
+                  08040fa0    000000b4                                 : k_sin.c.obj (.text:__kernel_sin)
+                  08041054    000000b0                                 : memset32.asm.obj (.text)
+                  08041104    000000b0                                 : memory.c.obj (.text:split)
+                  080411b4    000000a0     HL_rti.obj (.text:retain)
+                  08041254    00000098     rtsv7R4_A_be_v3D16_eabi.lib : _printfi.c.obj (.text:_ecpy)
+                  080412ec    00000098     HL_gio.obj (.text:retain)
+                  08041384    00000090     rtsv7R4_A_be_v3D16_eabi.lib : copy_decompress_lzss.c.obj (.text:decompress:lzss:__TI_decompress_lzss)
+                  08041414    0000008c                                 : s_frexp.c.obj (.text:frexp)
+                  080414a0    00000084                                 : atoi.c.obj (.text:atoi)
+                  08041524    00000080                                 : _ltoa.c.obj (.text:__TI_ltoa)
+                  080415a4    0000007c                                 : fd_toull32.asm.obj (.text)
+                  08041620    00000074                                 : _printfi.c.obj (.text:_pconv_f)
+                  08041694    00000068                                 : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit:__TI_auto_init_nobinit_nopinit)
+                  080416fc    00000068                                 : vsnprintf.c.obj (.text:vsnprintf)
+                  08041764    00000064                                 : _printfi.c.obj (.text:_fcpy)
+                  080417c8    0000005c                                 : vsnprintf.c.obj (.text:_outs)
+                  08041824    00000054     HL_sys_startup.obj (.text:retain)
+                  08041878    00000054     rtsv7R4_A_be_v3D16_eabi.lib : i_div32.asm.obj (.text)
+                  080418cc    00000050                                 : u_div32.asm.obj (.text)
+                  0804191c    00000040                                 : memory.c.obj (.text:free_list_insert)
+                  0804195c    00000040     sci_printf.obj (.text:my_usleep)
+                  0804199c    00000040     rtsv7R4_A_be_v3D16_eabi.lib : ull_tofd32.asm.obj (.text)
+                  080419dc    00000038                                 : e_sqrt.c.obj (.text:sqrt)
+                  08041a14    00000030                                 : memory.c.obj (.text:free_list_remove)
+                  08041a44    00000030                                 : memccpy.c.obj (.text:memccpy)
+                  08041a74    0000002c                                 : vsnprintf.c.obj (.text:_outc)
+                  08041aa0    00000028                                 : strchr.c.obj (.text:strchr)
+                  08041ac8    00000024                                 : ll_lsl32.asm.obj (.text)
+                  08041aec    00000024                                 : ll_lsr32.asm.obj (.text)
+                  08041b10    00000024                                 : wcslen.c.obj (.text:wcslen)
+                  08041b34    00000020                                 : strlen.c.obj (.text:strlen)
+                  08041b54    0000001c                                 : s_copysign.c.obj (.text:copysign)
+                  08041b70    00000014                                 : copy_decompress_none.c.obj (.text:decompress:none:__TI_decompress_none)
+                  08041b84    00000010                                 : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init)
+                  08041b94    0000000c                                 : errno.c.obj (.text:__aeabi_errno_addr)
+                  08041ba0    0000000c                                 : memory.c.obj (.text:malloc)
+                  08041bac    00000008                                 : exit.c.obj (.text:abort:abort)
+                  08041bb4    00000004                                 : _lock.c.obj (.text:_nop)
+                  08041bb8    00000004     HL_sys_phantom.obj (.text:retain)
+                  08041bbc    00000004     rtsv7R4_A_be_v3D16_eabi.lib : div0.asm.obj (.text)
+
+.const     0    08041bc0    000010ab     
+                  08041bc0    000003a0     HL_het.obj (.const:het1PROGRAM)
+                  08041f60    000003a0     HL_het.obj (.const:het2PROGRAM)
+                  08042300    00000200     HL_sys_vim.obj (.const:s_vim_init)
+                  08042500    00000108     rtsv7R4_A_be_v3D16_eabi.lib : k_rem_pio2.c.obj (.const:ipio2)
+                  08042608    00000101                                 : ctype.c.obj (.const:.string:_ctypes_)
+                  08042709    00000007     --HOLE-- [fill = 0]
+                  08042710    00000058                                 : s_atan.c.obj (.const:aT)
+                  08042768    00000048     YHInlToFixDcm.obj (.const:$P$T0$1)
+                  080427b0    00000048     YHInlToFixDcm.obj (.const:$P$T4$8)
+                  080427f8    00000048     MrAlg.obj (.const:$P$T5$6)
+                  08042840    00000048     YHInlToFixDcm.obj (.const:$P$T6$10)
+                  08042888    00000048     YHInlToFixDcm.obj (.const:$P$T7$11)
+                  080428d0    00000048     YHInlToFixDcm.obj (.const:$P$T8$12)
+                  08042918    00000048     YHInlToFixDcm.obj (.const:$P$T9$13)
+                  08042960    00000040     rtsv7R4_A_be_v3D16_eabi.lib : k_rem_pio2.c.obj (.const:PIo2)
+                  080429a0    00000030     YHInlToFixDcm.obj (.const:$P$T2$6)
+                  080429d0    00000022     main.obj (.const:.string:buf_18b20_A$2)
+                  080429f2    00000022     main.obj (.const:.string:buf_18b20_B$3)
+                  08042a14    00000004     --HOLE-- [fill = 0]
+                  08042a18    00000020     MrMath.obj (.const:$P$T0$1)
+                  08042a38    00000020     MrMath.obj (.const:$P$T1$2)
+                  08042a58    00000020     YHInlToFixDcm.obj (.const:$P$T1$2)
+                  08042a78    00000020     MrAlg.obj (.const:$P$T2$3)
+                  08042a98    00000020     MrMath.obj (.const:$P$T2$3)
+                  08042ab8    00000020     MrAlg.obj (.const:$P$T3$4)
+                  08042ad8    00000020     YHInlToFixDcm.obj (.const:$P$T3$7)
+                  08042af8    00000020     MrAlg.obj (.const:$P$T4$5)
+                  08042b18    00000020     YHInlToFixDcm.obj (.const:$P$T5$9)
+                  08042b38    00000020     rtsv7R4_A_be_v3D16_eabi.lib : s_atan.c.obj (.const:atanhi)
+                  08042b58    00000020                                 : s_atan.c.obj (.const:atanlo)
+                  08042b78    00000020     HL_het.obj (.const:s_het1pwmPolarity)
+                  08042b98    00000020     HL_het.obj (.const:s_het2pwmPolarity)
+                  08042bb8    00000018     MrAlg.obj (.const:$P$T0$1)
+                  08042bd0    00000018     MrAlg.obj (.const:$P$T1$2)
+                  08042be8    00000018     MrAlg.obj (.const:$P$T6$7)
+                  08042c00    00000010     MrAlg.obj (.const:$P$T10$11)
+                  08042c10    00000010     MrAlg.obj (.const:$P$T7$8)
+                  08042c20    00000010     MrAlg.obj (.const:$P$T8$9)
+                  08042c30    00000010     MrAlg.obj (.const:$P$T9$10)
+                  08042c40    00000010     rtsv7R4_A_be_v3D16_eabi.lib : e_fmod.c.obj (.const:Zero)
+                  08042c50    00000010                                 : k_rem_pio2.c.obj (.const:init_jk)
+                  08042c60    0000000b     MrTmTc.obj (.const:.string:$P$T0$2)
+
+.cinit     0    08042c80    00000280     
+                  08042c80    0000025c     (.cinit..data.load) [load image, compression = lzss]
+                  08042edc    0000000c     (__TI_handler_table)
+                  08042ee8    00000008     (.cinit..bss.load) [load image, compression = zero_init]
+                  08042ef0    00000010     (__TI_cinit_table)
+
+.bss       0    0800c800    00002676     UNINITIALIZED
+                  0800c800    0000140c     MrTmTc.obj (.bss:MrdrTcQueue)
+                  0800dc0c    00000806     (.common:g_buf_image_buf)
+                  0800e412    000003be     (.common:g_str_rx_data_from_bc)
+                  0800e7d0    00000161     MrTmTc.obj (.bss:MrdrTm)
+                  0800e931    00000004     MrTmTc.obj (.bss:MrdrCmdMsg)
+                  0800e935    00000001     (.common:g_emif_update_raw_crc_INT)
+                  0800e936    00000002     1553B_test.obj (.bss:int_reg$1)
+                  0800e938    000000d8     (.common:MrdrCal)
+                  0800ea10    000000d0     (.common:g_str_slow_tm_data)
+                  0800eae0    00000084     (.common:g_str_tc_queue)
+                  0800eb64    00000004     (.common:g_1553b_mode_test_long_state)
+                  0800eb68    00000058     (.common:MrdrEngOut)
+                  0800ebc0    00000058     (.common:g_msg)
+                  0800ec18    00000050     HL_sci.obj (.bss:g_sciTransfer_t)
+                  0800ec68    00000050     (.common:MrdrRect)
+                  0800ecb8    00000048     1553B_test.obj (.bss:recv_msg$2)
+                  0800ed00    00000031     (.common:g_fpga_tm_data)
+                  0800ed31    00000031     (.common:g_fpga_tm_data_b)
+                  0800ed62    00000002     (.common:EngOpenFlag)
+                  0800ed64    00000030     MrAlg.obj (.bss:axis_state)
+                  0800ed94    0000002e     (.common:g_str_fast_tm_data)
+                  0800edc2    00000002     (.common:MrdrEngFlag)
+                  0800edc4    00000004     (.common:g_1553b_mode_test_tc_recv)
+                  0800edc8    00000028     (.common:MrdrCollect)
+                  0800edf0    00000020     (.common:g_fpga_tm_data_analog_value)
+                  0800ee10    0000001c     MrAlg.obj (.bss:axis_params)
+                  0800ee2c    00000004     (.common:g_1553b_subaddr2_2_isr)
+                  0800ee30    00000018     (.common:MrdrEngIn)
+                  0800ee48    00000010     MrMode.obj (.bss:MrdrMode)
+                  0800ee58    00000010     (.common:recv_smu_sys_time)
+                  0800ee68    0000000c     (.common:g_str_tc_back_data)
+                  0800ee74    00000002     (.common:msg_val_INT)
+
+.data      0    0800ee78    000012fc     UNINITIALIZED
+                  0800ee78    00000400     main.obj (.data:euart3_buf)
+                  0800f278    000003f0     YHInlToFixDcm.obj (.data:k$5)
+                  0800f668    000001e8     MrGlobal.obj (.data:MrdrRadio)
+                  0800f850    00000180     MrGlobal.obj (.data:E_R0_sta)
+                  0800f9d0    00000150     YHInlToFixDcm.obj (.data:A$3)
+                  0800fb20    00000150     YHInlToFixDcm.obj (.data:B$4)
+                  0800fc70    00000100     main.obj (.data:yc_fpga)
+                  0800fd70    000000f0     mcu_update.obj (.data:image_data_tmp)
+                  0800fe60    000000e8     MrGlobal.obj (.data:MrdrParam)
+                  0800ff48    000000d1     MrDebug.obj (.data:DebugRadio)
+                  08010019    00000001     --HOLE--
+                  0801001a    00000002     1553B_test.obj (.data)
+                  0801001c    00000041     main.obj (.data)
+                  0801005d    00000001     --HOLE--
+                  0801005e    00000002     MrTmTc.obj (.data)
+                  08010060    00000034     MrAlg.obj (.data)
+                  08010094    0000002e     MrTmTc.obj (.data:MrdrRequestTm)
+                  080100c2    00000002     xy_euart.obj (.data)
+                  080100c4    00000018     mcu_update.obj (.data)
+                  080100dc    00000015     MrTmTc.obj (.data:MrdrRealtimeTm)
+                  080100f1    00000001     --HOLE--
+                  080100f2    00000006     mcu_update.obj (.data:g_u16_image_m_crc)
+                  080100f8    00000010     MrAlg.obj (.data:CtrlCmdInt)
+                  08010108    00000010     MrGlobal.obj (.data)
+                  08010118    00000010     MrMode.obj (.data)
+                  08010128    00000010     1553B_test.obj (.data:g_buf_B1553_station_pos_cmd)
+                  08010138    0000000f     1553B_test.obj (.data:timebroadcast_buf)
+                  08010147    0000000c     MrMode.obj (.data:buf_fpga_test)
+                  08010153    00000001     --HOLE--
+                  08010154    00000008     rtsv7R4_A_be_v3D16_eabi.lib : _lock.c.obj (.data:$O1$$)
+                  0801015c    00000008                                 : memory.c.obj (.data:$O1$$)
+                  08010164    00000008     mcu_update.obj (.data:g_u16_buf_B1553_update_cmd)
+                  0801016c    00000004     MrGlobal.obj (.data:converter_data)
+                  08010170    00000004     rtsv7R4_A_be_v3D16_eabi.lib : errno.c.obj (.data)
+
+.sysmem    0    08010178    00000800     UNINITIALIZED
+                  08010178    00000010     rtsv7R4_A_be_v3D16_eabi.lib : memory.c.obj (.sysmem)
+                  08010188    000007f0     --HOLE--
+
+__llvm_prf_cnts 
+*          0    0800c800    00000000     UNINITIALIZED
+
+MODULE SUMMARY
+
+       Module                       code     ro data   rw data
+       ------                       ----     -------   -------
+    .\
+       main.obj                     5312     68        1360   
+    +--+----------------------------+--------+---------+---------+
+       Total:                       5312     68        1360   
+                                                              
+    .\galaxy\src\
+       1553B_test.obj               8452     0         1479   
+       mcu_update.obj               3432     0         2332   
+       mram_important_data.obj      4528     0         0      
+       tctm_data.obj                3124     0         130    
+       xy_euart.obj                 1344     0         2      
+       crc_check.obj                1024     0         0      
+       sci_printf.obj               788      0         0      
+       rti_delay.obj                268      0         0      
+    +--+----------------------------+--------+---------+---------+
+       Total:                       22960    0         3943   
+                                                              
+    .\halcogen_lc4357\source\
+       HL_het.obj                   3024     1920      0      
+       HL_sci.obj                   4092     0         80     
+       HL_sys_vim.obj               3188     512       0      
+       HL_pinmux.obj                2488     0         0      
+       HL_system.obj                2456     0         0      
+       HL_esm.obj                   2308     0         0      
+       HL_rti.obj                   1852     0         0      
+       HL_gio.obj                   1308     0         0      
+       HL_sys_core.obj              964      0         0      
+       HL_emif.obj                  764      0         0      
+       HL_notification.obj          432      0         0      
+       HL_sys_startup.obj           84       0         0      
+       HL_sys_intvecs.obj           32       0         0      
+       HL_sys_phantom.obj           4        0         0      
+    +--+----------------------------+--------+---------+---------+
+       Total:                       22996    2432      80     
+                                                              
+    .\mrdr\
+       MrTmTc.obj                   15020    11        5558   
+       MrAlg.obj                    9464     304       144    
+       MrMode.obj                   8856     0         132    
+       MrMath.obj                   6872     96        0      
+       YHInlToFixDcm.obj            3864     576       1680   
+       MrGlobal.obj                 0        0         1576   
+       MrDebug.obj                  664      0         209    
+       MrMain.obj                   488      0         0      
+    +--+----------------------------+--------+---------+---------+
+       Total:                       45228    987       9299   
+                                                              
+    C:\ti\ccs1240\ccs\tools\compiler\ti-cgt-arm_20.2.7.LTS\lib\rtsv7R4_A_be_v3D16_eabi.lib
+       _printfi.c.obj               6845     0         0      
+       k_rem_pio2.c.obj             1936     344       0      
+       s_cos.c.obj                  1236     0         0      
+       s_sin.c.obj                  1232     0         0      
+       memory.c.obj                 1080     0         8      
+       e_fmod.c.obj                 748      16        0      
+       ull_div32.asm.obj            692      0         0      
+       s_atan.c.obj                 504      152       0      
+       ti_fmax.c.obj                600      0         0      
+       e_atan2.c.obj                592      0         0      
+       memcpy32.asm.obj             384      0         0      
+       s_floor.c.obj                316      0         0      
+       s_ceil.c.obj                 308      0         0      
+       s_scalbn.c.obj               288      0         0      
+       ctype.c.obj                  0        257       0      
+       vsnprintf.c.obj              240      0         0      
+       s_modf.c.obj                 220      0         0      
+       k_cos.c.obj                  196      0         0      
+       k_sin.c.obj                  180      0         0      
+       memset32.asm.obj             176      0         0      
+       copy_decompress_lzss.c.obj   144      0         0      
+       s_frexp.c.obj                140      0         0      
+       atoi.c.obj                   132      0         0      
+       _ltoa.c.obj                  128      0         0      
+       fd_toull32.asm.obj           124      0         0      
+       autoinit.c.obj               104      0         0      
+       i_div32.asm.obj              84       0         0      
+       u_div32.asm.obj              80       0         0      
+       ull_tofd32.asm.obj           64       0         0      
+       e_sqrt.c.obj                 56       0         0      
+       memccpy.c.obj                48       0         0      
+       strchr.c.obj                 40       0         0      
+       ll_lsl32.asm.obj             36       0         0      
+       ll_lsr32.asm.obj             36       0         0      
+       wcslen.c.obj                 36       0         0      
+       strlen.c.obj                 32       0         0      
+       s_copysign.c.obj             28       0         0      
+       copy_decompress_none.c.obj   20       0         0      
+       copy_zero_init.c.obj         16       0         0      
+       errno.c.obj                  12       0         4      
+       _lock.c.obj                  4        0         8      
+       exit.c.obj                   8        0         0      
+       div0.asm.obj                 4        0         0      
+    +--+----------------------------+--------+---------+---------+
+       Total:                       19149    769       20     
+                                                              
+       Heap:                        0        0         2048   
+       Linker Generated:            0        640       0      
+    +--+----------------------------+--------+---------+---------+
+       Grand Total:                 115645   4896      16750  
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 08042ef0 records: 2, size/record: 8, table size: 16
+	.data: load addr=08042c80, load size=0000025c bytes, run addr=0800ee78, run size=000012fc bytes, compression=lzss
+	.bss: load addr=08042ee8, load size=00000008 bytes, run addr=0800c800, run size=00002676 bytes, compression=zero_init
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 08042edc records: 3, size/record: 4, table size: 12
+	index: 0, handler: __TI_zero_init
+	index: 1, handler: __TI_decompress_lzss
+	index: 2, handler: __TI_decompress_none
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+address   name                                
+-------   ----                                
+0802f20c  B1553_tc_Dequeue                    
+0802f128  B1553_tc_Enqueue                    
+0802fc00  Byte2EqualInt16                     
+0802fb60  Byte2EqualUint16                    
+0802fe58  Byte4CopySingle                     
+0802fca0  Byte4EqualUint32                    
+0802fec0  Byte8CopyDbl                        
+0802fd5c  Byte8EqualUint64                    
+08041bac  C$$EXIT                             
+080378d0  Data_checksum                       
+08030234  DblArrIsNor                         
+0803041c  DblArrIsZero                        
+0802ff00  DblCopyByte8                        
+08030044  DblEqual                            
+080301dc  DblIsNor                            
+08030380  DblIsZero                           
+08030ffc  DblLimitRange                       
+0803106c  DblLimitRange_Track                 
+0802ffcc  DblSign                             
+0800ff48  DebugRadio                          
+0803efcc  DebugRadioTransfer                  
+0800f850  E_R0_sta                            
+0800ed62  EngOpenFlag                         
+0801002c  GL_INT_CNT                          
+08010024  GL_RTI_CNT                          
+08010028  GL_WDT_CNT                          
+08031638  GSPP_checksum                       
+080316c8  GSPP_checksum_Fpga                  
+080267f0  GSPP_checksum_Fpga_Ctrl             
+0802fc34  Int16EqualByte2                     
+0803c044  IsdwdKeySequenceCorrect             
+08030d64  MainRange                           
+08030c6c  Matrix33MulVec3                     
+08031580  MatrixTranspose                     
+0802ff30  ModuleVec                           
+08025c98  MrCollectParse                      
+0803f94c  MrCollectUpdate                     
+0802a220  MrCtrlCmdCal                        
+08029c7c  MrCtrlCmdCal_backup                 
+0802a4f4  MrCtrlCmdPol                        
+080258bc  MrDequeue                           
+08026670  MrEngCtrlFrame                      
+0803f9b4  MrEngOutFetch                       
+08025850  MrEnqueue                           
+080292cc  MrEpochTimeAlign                    
+0802b7c4  MrFetchModeStage                    
+08026164  MrFetchTm                           
+0803f9d0  MrMain                              
+0802cf88  MrModeAntExpand                     
+0802d4a8  MrModeAntPack                       
+0802cbb4  MrModeAutoTrack                     
+0802c064  MrModeCached                        
+0802d728  MrModeKeep                          
+0802c150  MrModeNone                          
+0802c2e8  MrModeProTrack                      
+0802d7ac  MrModeZero                          
+0802c078  MrPerRunInit                        
+08029a84  MrPointAngCal                       
+080295fc  MrPointVecCal                       
+0802b6cc  MrPolZeroCal                        
+0803f980  MrProTrackCmdAng                    
+08025928  MrRadioParse                        
+08025d5c  MrRealtimeTmCreate                  
+080260f4  MrRealtimeTmFetch                   
+0802ab04  MrRecSearch                         
+08025f18  MrRequestTmCreate                   
+0802612c  MrRequestTmFetch                    
+08029498  MrRsta_i                            
+0803f92c  MrSignalPowerUpdate                 
+0803efc8  MrSimCloseLoop                      
+0803f8f0  MrSystUpdate                        
+08026adc  MrTcParse                           
+08026764  MrTcWlimTmk9085                     
+08025cfc  MrTmFrame                           
+080261b8  MrTmUserUpdate                      
+0800e938  MrdrCal                             
+0800edc8  MrdrCollect                         
+0800edc2  MrdrEngFlag                         
+0800ee30  MrdrEngIn                           
+0800eb68  MrdrEngOut                          
+0800fe60  MrdrParam                           
+0800f668  MrdrRadio                           
+080100dc  MrdrRealtimeTm                      
+0800ec68  MrdrRect                            
+08010094  MrdrRequestTm                       
+08010110  MrdrSignalPower                     
+08010108  MrdrSystMs                          
+080305d4  QuatConvMatrix                      
+0803048c  QuatMulQuat                         
+08030a24  QuatNormal                          
+UNDEFED   SHT$$INIT_ARRAY$$Base               
+UNDEFED   SHT$$INIT_ARRAY$$Limit              
+0803016c  SingleArrIsNor                      
+08030308  SingleArrIsZero                     
+0802fe90  SingleCopyByte4                     
+080300d4  SingleIsInf                         
+08030088  SingleIsNaN                         
+08030120  SingleIsNor                         
+080302ac  SingleIsZero                        
+0802b7e8  SmuMainAfter_eng_close_open_loop    
+08031eb8  SmuMainBefore                       
+0802fb94  Uint16EqualByte2                    
+0802fcf0  Uint32EqualByte4                    
+0802fde4  Uint64EqualByte8                    
+08030f44  Vec3LimitRange                      
+08030bb4  VecNormal                           
+00000800  __SYSMEM_SIZE                       
+08042ef0  __TI_CINIT_Base                     
+08042f00  __TI_CINIT_Limit                    
+08042edc  __TI_Handler_Table_Base             
+08042ee8  __TI_Handler_Table_Limit            
+0803de38  __TI_PINIT_Base                     
+0803de3c  __TI_PINIT_Limit                    
+08041694  __TI_auto_init_nobinit_nopinit      
+08041384  __TI_decompress_lzss                
+08041b70  __TI_decompress_none                
+08041524  __TI_ltoa                           
+ffffffff  __TI_pprof_out_hndl                 
+08034ca4  __TI_printfi                        
+ffffffff  __TI_prof_data_size                 
+ffffffff  __TI_prof_data_start                
+08042c80  __TI_static_base__                  
+08041b84  __TI_zero_init                      
+08036150  __YHDcmXDcm                         
+08035ccc  __YHEulToDcm                        
+08036950  __YHInlToFixDcm                     
+080363e8  __YHNutation                        
+080368e8  __YHPoleWander                      
+0803627c  __YHPrecession                      
+08035c50  __YHRAD_2PI                         
+080367c4  __YHRotation                        
+080415a4  __aeabi_d2ulz                       
+08041b94  __aeabi_errno_addr                  
+08041878  __aeabi_idiv                        
+08041bbc  __aeabi_idiv0                       
+08041878  __aeabi_idivmod                     
+08041bbc  __aeabi_ldiv0                       
+08041ac8  __aeabi_llsl                        
+08041aec  __aeabi_llsr                        
+08041054  __aeabi_memclr                      
+08041054  __aeabi_memclr4                     
+08041054  __aeabi_memclr8                     
+0803fe20  __aeabi_memcpy                      
+0803fe20  __aeabi_memcpy4                     
+0803fe20  __aeabi_memcpy8                     
+08041058  __aeabi_memset                      
+08041058  __aeabi_memset4                     
+08041058  __aeabi_memset8                     
+080418cc  __aeabi_uidiv                       
+080418cc  __aeabi_uidivmod                    
+0804199c  __aeabi_ul2d                        
+0803ed14  __aeabi_uldivmod                    
+ffffffff  __binit__                           
+ffffffff  __c_args__                          
+08040edc  __kernel_cos                        
+0803ad6c  __kernel_rem_pio2                   
+08040fa0  __kernel_sin                        
+0800c800  __start___llvm_prf_cnts             
+0800c800  __stop___llvm_prf_cnts              
+08041824  _c_int00                            
+0803ddec  _cacheDisable_                      
+0803dda8  _cacheEnable_                       
+0803dd88  _checkMemInitOn_                    
+0803dc94  _coreClearAuxiliaryDataFault_       
+0803dca8  _coreClearAuxiliaryInstructionFault_
+0803dc6c  _coreClearDataFaultAddress_         
+0803dc44  _coreClearDataFault_                
+0803dc80  _coreClearInstructionFaultAddress_  
+0803dc58  _coreClearInstructionFault_         
+0803dc1c  _coreDisableEventBusExport_         
+0803dc0c  _coreEnableEventBusExport_          
+0803dc2c  _coreEnableIrqVicOffset_            
+0803dbf4  _coreEnableVfp_                     
+0803dc8c  _coreGetAuxiliaryDataFault_         
+0803dca0  _coreGetAuxiliaryInstructionFault_  
+0803dc64  _coreGetDataFaultAddress_           
+0803dc3c  _coreGetDataFault_                  
+0803dc78  _coreGetInstructionFaultAddress_    
+0803dc50  _coreGetInstructionFault_           
+0803da7c  _coreInitRegisters_                 
+0803db88  _coreInitStackPointer_              
+08042608  _ctypes_                            
+0803de10  _dCacheInvalidate_                  
+0803dcb4  _disable_IRQ_interrupt_             
+0803dcbc  _enable_IRQ_interrupt_              
+0803dcc4  _enable_interrupt_                  
+0803dccc  _esmCcmErrorsClear_                 
+0803dbd4  _getCPSRValue_                      
+0803dbdc  _gotoCPUIdle_                       
+0803de24  _iCacheInvalidate_                  
+08010154  _lock                               
+0803dd54  _memInit_                           
+08041bb4  _nop                                
+08010178  _sys_memory                         
+UNDEFED   _system_post_cinit                  
+08010158  _unlock                             
+08041bac  abort                               
+0802be64  adc_to_voltage                      
+08010118  adc_voltage                         
+0803fc88  aligned_alloc                       
+08037a90  assign_attitude_data                
+0803f6f8  atan                                
+0803f260  atan2                               
+0803f260  atan2l                              
+0803f6f8  atanl                               
+080414a0  atoi                                
+08037a60  be16_to_float                       
+08025820  be16_to_float_tc                    
+ffffffff  binit                               
+08010147  buf_fpga_test                       
+0803fb38  canErrorNotification                
+0803fb60  canMessageNotification              
+0803fb4c  canStatusChangeNotification         
+08010058  can_cnt                             
+08038c1c  capGetSignal                        
+08040668  ceil                                
+08040668  ceill                               
+0803d9c8  check_data                          
+08037960  combine_time_parts                  
+0801016c  converter_data                      
+08031988  copy_array                          
+0803d92c  copy_unaligned_data                 
+08041b54  copysign                            
+08041b54  copysignl                           
+0803c854  cos                                 
+0803c854  cosl                                
+0803d73c  crc16_emif_unaligned                
+0803fc28  crcNotification                     
+0803a380  customTrimLPO                       
+0803fb74  dccNotification                     
+0803fb10  dmaGroupANotification               
+0803c0b4  dwdClearFlag                        
+0803bfb8  dwdCounterEnable                    
+0803c01c  dwdGenerateSysReset                 
+0803c07c  dwdGetStatus                        
+0803c0d0  dwdGetViolationStatus               
+0803bf28  dwdInit                             
+0803bff4  dwdReset                            
+0803bfd4  dwdSetPreload                       
+0803bfa0  dwwdGetCurrentDownCounter           
+0803bf54  dwwdInit                            
+08038bdc  edgeDisableNotification             
+08038ba0  edgeEnableNotification              
+08038b74  edgeGetCounter                      
+0803fc00  edgeNotification                    
+08038b48  edgeResetCounter                    
+0803e270  emifGetConfigValue                  
+0802dbd4  emif_1553B_read                     
+0802dc04  emif_1553B_write                    
+0803e180  emif_ASYNC1Init                     
+0803e1d0  emif_ASYNC2Init                     
+0803e220  emif_ASYNC3Init                     
+0803e17c  emif_SDRAMInit                      
+0803e3c8  emif_SDRAM_StartupInit              
+0803c3b4  emif_fpga_32_read                   
+0803c428  emif_fpga_32_write                  
+0803c34c  emif_fpga_read                      
+0803c37c  emif_fpga_write                     
+0802f358  emif_update_raw_crc                 
+0803fc74  epcCAMFullNotification              
+0803fc78  epcFIFOFullNotification             
+0803fc60  eqepNotification                    
+08010170  errno                               
+0803b6fc  esmActivateNormalOperation          
+0803b848  esmClearStatus                      
+0803b8ac  esmClearStatusBuffer                
+0803b888  esmClearStatusUpper                 
+0803b6a8  esmDisableError                     
+0803b6d0  esmDisableErrorUpper                
+0803b750  esmDisableInterrupt                 
+0803b778  esmDisableInterruptUpper            
+0803b664  esmEnableError                      
+0803b68c  esmEnableErrorUpper                 
+0803b70c  esmEnableInterrupt                  
+0803b734  esmEnableInterruptUpper             
+0803b9dc  esmEnterSelfTest                    
+0803b648  esmError                            
+0803bab4  esmGetConfigValue                   
+0803b8e8  esmGetStatus                        
+0803b9b4  esmGetStatusBuffer                  
+0803b96c  esmGetStatusUpper                   
+0803fad8  esmGroup1Notification               
+0803faec  esmGroup2Notification               
+0803fb00  esmGroup3Notification               
+0803ffa0  esmHighInterrupt                    
+0803b4ec  esmInit                             
+0803ba64  esmSelfTestStatus                   
+0803b8c8  esmSetCounterPreloadValue           
+0803b794  esmSetInterruptLevel                
+0803b808  esmSetInterruptLevelUpper           
+0803b6ec  esmTriggerErrorPinReset             
+0803fc3c  etpwmNotification                   
+0803fc4c  etpwmTripNotification               
+08010036  euart1_head                         
+08010038  euart1_tail                         
+0801003a  euart2_head                         
+0801003c  euart2_tail                         
+0800ee78  euart3_buf                          
+0801003e  euart3_head                         
+08010040  euart3_tail                         
+0803c4a4  euart_init                          
+0803c5f8  euart_recv                          
+0803c5d0  euart_rxfifo_len                    
+0803c6c8  euart_send                          
+0804052c  floor                               
+0804052c  floorl                              
+080408cc  fmax                                
+080408cc  fmaxl                               
+0804079c  fmin                                
+0804079c  fminl                               
+0803e478  fmod                                
+0803e478  fmodl                               
+0802dc3c  fpga_1553B_read_mem                 
+0802dc58  fpga_1553B_read_mem_block_test      
+08026878  fpga_ctrl_cmd                       
+08031c60  fpga_internal_uart_recv             
+080317a0  fpga_route_recv                     
+0803c7b8  fpga_send                           
+0803204c  fpga_tc_18b20_id_init               
+0803181c  fpga_uart_recv_parser               
+08040118  free                                
+08041414  frexp                               
+08041414  frexpl                              
+0800eb64  g_1553b_mode_test_long_state        
+0800edc4  g_1553b_mode_test_tc_recv           
+0800ee2c  g_1553b_subaddr2_2_isr              
+08010060  g_Agl_C_flag                        
+08010128  g_buf_B1553_station_pos_cmd         
+0800dc0c  g_buf_image_buf                     
+0800e935  g_emif_update_raw_crc_INT           
+08010044  g_fai_cmd                           
+08010033  g_fpga_recv_check                   
+0800ed00  g_fpga_tm_data                      
+0800edf0  g_fpga_tm_data_analog_value         
+0800ed31  g_fpga_tm_data_b                    
+08010059  g_fpga_uart_recv_aa                 
+0801005a  g_fpga_uart_recv_len                
+08010034  g_fpga_uart_recv_sta                
+08010030  g_init_18B20                        
+0800ebc0  g_msg                               
+0801005b  g_send_slow_tm_data_flag            
+0800ed94  g_str_fast_tm_data                  
+0800e412  g_str_rx_data_from_bc               
+0800ea10  g_str_slow_tm_data                  
+0800ee68  g_str_tc_back_data                  
+0800eae0  g_str_tc_queue                      
+08010048  g_theta_cmd                         
+080100c2  g_tx_fifo_len                       
+0801001c  g_tx_vector_word_tmp                
+08010164  g_u16_buf_B1553_update_cmd          
+080100da  g_u16_image_flash_crc               
+080100f2  g_u16_image_m_crc                   
+080100d2  g_u16_update_data_crc               
+080100d0  g_u16_update_data_total_packnum     
+080100cc  g_u32_flash_image_len               
+080100c8  g_u32_update_data_len               
+08010032  g_u8_1s_timer                       
+08010035  g_u8_fpga_recv_len                  
+080100c4  g_u8_recv_update_cmd_flag           
+080100d4  g_u8_update_sta                     
+08010031  g_wdt_flag                          
+08039e28  getResetSource                      
+0803d458  gioDisableNotification              
+0803d3f0  gioEnableNotification               
+0803d358  gioGetBit                           
+0803d4c0  gioGetConfigValue                   
+0803d380  gioGetPort                          
+080412ec  gioHighLevelInterrupt               
+0803d1f8  gioInit                             
+080327f4  gioNotification                     
+0803d2e8  gioSetBit                           
+0803d2c8  gioSetDirection                     
+0803d338  gioSetPort                          
+0803d398  gioToggleBit                        
+08038d28  het1GetConfigValue                  
+08038eb8  het2GetConfigValue                  
+08038d10  hetGetTimestamp                     
+08038504  hetInit                             
+0803fc14  hetNotification                     
+08038cf4  hetResetTimestamp                   
+0803eb54  hexDump                             
+0803fb9c  i2cNotification                     
+0800fd70  image_data_tmp                      
+0802e744  init_1553B                          
+080409f4  ldexp                               
+080409f4  ldexpl                              
+0803d67c  lib_crc16                           
+08032858  main                                
+08041ba0  malloc                              
+08039c54  mapClocks                           
+08030820  matrixConvQuat                      
+08037404  mcu_update                          
+0803fc88  memalign                            
+08041a44  memccpy                             
+0803fe20  memcpy                              
+08041064  memset                              
+08040d38  modf                                
+08040d38  modfl                               
+0801004c  mram1_head_addrPtr                  
+08032b84  mram_data_read                      
+08032bac  mram_data_read_and_tmr              
+08032af8  mram_data_write                     
+08032b20  mram_data_write_all_area            
+0800ee74  msg_val_INT                         
+080390d4  muxInit                             
+0804195c  my_usleep                           
+0803174c  obdc_bb_relay_uart_parser           
+080310ec  orb2rv                              
+080100d6  pack_seq                            
+080100d8  pack_seq_old                        
+08039ba0  periphInit                          
+08041bb8  phantomInterrupt                    
+0802beb4  process_fpga_uart_data              
+08038b18  pwmDisableNotification              
+08038ad0  pwmEnableNotification               
+080389f0  pwmGetSignal                        
+0803fbe8  pwmNotification                     
+080386f0  pwmSetDuty                          
+08038840  pwmSetSignal                        
+08038688  pwmStart                            
+080386bc  pwmStop                             
+08031f7c  readMram1_setFaiThetaZero           
+08032e80  read_mram_data_to_str_init          
+0800ee58  recv_smu_sys_time                   
+08025800  resetEntry                          
+08036d54  rs422_image_proc                    
+08036c50  rs422_image_recv                    
+0802e00c  rt_isr                              
+080411b4  rtiCompare0Interrupt                
+08041200  rtiCompare1Interrupt                
+08040c7c  rtiDelay_ms                         
+08040cd4  rtiDelay_us                         
+0803c188  rtiDisableNotification              
+0803c15c  rtiEnableNotification               
+0803c1a8  rtiGetConfigValue                   
+0803be90  rtiGetCurrentTick                   
+08040c2c  rtiGetMyTick                        
+0803be64  rtiGetPeriod                        
+0803bc78  rtiInit                             
+08032480  rtiNotification                     
+0803bdcc  rtiResetCounter                     
+0803be38  rtiSetPeriod                        
+0803bd6c  rtiStartCounter                     
+0803bd9c  rtiStopCounter                      
+08036b68  save_image_to_mram                  
+080409f4  scalbn                              
+080409f4  scalbnl                             
+0803461c  sci1GetConfigValue                  
+08034774  sci2GetConfigValue                  
+080348cc  sci3GetConfigValue                  
+08034a24  sci4GetConfigValue                  
+08034490  sciDisableLoopback                  
+08034544  sciDisableNotification              
+0803ea40  sciDisplayText                      
+0803445c  sciEnableLoopback                   
+080344ac  sciEnableNotification               
+080345dc  sciEnterResetState                  
+080345fc  sciExitResetState                   
+08033ca8  sciInit                             
+080342d4  sciIsIdleDetected                   
+080342b8  sciIsRxReady                        
+08034108  sciIsTxReady                        
+0803fbb0  sciNotification                     
+0803434c  sciReceive                          
+08034320  sciReceiveByte                      
+080342f0  sciRxError                          
+08034154  sciSend                             
+08034124  sciSendByte                         
+0803406c  sciSetBaudrate                      
+0803404c  sciSetFunctional                    
+0803eb0c  sci_printf                          
+0803eaa0  sci_vprintf                         
+0802dda8  send_data_to_bc                     
+0802dcc4  send_time_to_fpga                   
+08039b60  setupFlash                          
+08039a8c  setupPLL                            
+0803cd28  sin                                 
+0803cd28  sinl                                
+0803fbd8  spiEndNotification                  
+0803fbc4  spiNotification                     
+080379fc  split_double_to_uint32              
+080419dc  sqrt                                
+080419dc  sqrtl                               
+08041aa0  strchr                              
+08041b34  strlen                              
+0802e5a4  sub_addr_ctrl_config                
+08039f50  systemGetConfigValue                
+08039d80  systemInit                          
+08039df8  systemPowerDown                     
+0802e970  tc_proc                             
+0802f4c4  tctm_data_init                      
+080320b8  thread_1                            
+08010138  timebroadcast_buf                   
+08010052  tlm_fast_epdu_counter               
+08010050  tlm_stat_epdu_counter               
+080380b8  tm_fast_packed                      
+08037d50  tm_slow_packed                      
+08039aec  trimLPO                             
+08010054  uart_recv_cnt                       
+08010056  uart_send_cnt                       
+0803a4f8  vimChannelMap                       
+0803a764  vimDisableInterrupt                 
+0803de40  vimECCErrorHandler                  
+0803a59c  vimEnableInterrupt                  
+0803a810  vimGetConfigValue                   
+0803a424  vimInit                             
+080416fc  vsnprintf                           
+08041b10  wcslen                              
+08031a60  xy_motor_init                       
+0800fc70  yc_fpga                             
+080319ac  yc_fpga_send                        
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+address   name                                
+-------   ----                                
+00000800  __SYSMEM_SIZE                       
+0800c800  __start___llvm_prf_cnts             
+0800c800  __stop___llvm_prf_cnts              
+0800dc0c  g_buf_image_buf                     
+0800e412  g_str_rx_data_from_bc               
+0800e935  g_emif_update_raw_crc_INT           
+0800e938  MrdrCal                             
+0800ea10  g_str_slow_tm_data                  
+0800eae0  g_str_tc_queue                      
+0800eb64  g_1553b_mode_test_long_state        
+0800eb68  MrdrEngOut                          
+0800ebc0  g_msg                               
+0800ec68  MrdrRect                            
+0800ed00  g_fpga_tm_data                      
+0800ed31  g_fpga_tm_data_b                    
+0800ed62  EngOpenFlag                         
+0800ed94  g_str_fast_tm_data                  
+0800edc2  MrdrEngFlag                         
+0800edc4  g_1553b_mode_test_tc_recv           
+0800edc8  MrdrCollect                         
+0800edf0  g_fpga_tm_data_analog_value         
+0800ee2c  g_1553b_subaddr2_2_isr              
+0800ee30  MrdrEngIn                           
+0800ee58  recv_smu_sys_time                   
+0800ee68  g_str_tc_back_data                  
+0800ee74  msg_val_INT                         
+0800ee78  euart3_buf                          
+0800f668  MrdrRadio                           
+0800f850  E_R0_sta                            
+0800fc70  yc_fpga                             
+0800fd70  image_data_tmp                      
+0800fe60  MrdrParam                           
+0800ff48  DebugRadio                          
+0801001c  g_tx_vector_word_tmp                
+08010024  GL_RTI_CNT                          
+08010028  GL_WDT_CNT                          
+0801002c  GL_INT_CNT                          
+08010030  g_init_18B20                        
+08010031  g_wdt_flag                          
+08010032  g_u8_1s_timer                       
+08010033  g_fpga_recv_check                   
+08010034  g_fpga_uart_recv_sta                
+08010035  g_u8_fpga_recv_len                  
+08010036  euart1_head                         
+08010038  euart1_tail                         
+0801003a  euart2_head                         
+0801003c  euart2_tail                         
+0801003e  euart3_head                         
+08010040  euart3_tail                         
+08010044  g_fai_cmd                           
+08010048  g_theta_cmd                         
+0801004c  mram1_head_addrPtr                  
+08010050  tlm_stat_epdu_counter               
+08010052  tlm_fast_epdu_counter               
+08010054  uart_recv_cnt                       
+08010056  uart_send_cnt                       
+08010058  can_cnt                             
+08010059  g_fpga_uart_recv_aa                 
+0801005a  g_fpga_uart_recv_len                
+0801005b  g_send_slow_tm_data_flag            
+08010060  g_Agl_C_flag                        
+08010094  MrdrRequestTm                       
+080100c2  g_tx_fifo_len                       
+080100c4  g_u8_recv_update_cmd_flag           
+080100c8  g_u32_update_data_len               
+080100cc  g_u32_flash_image_len               
+080100d0  g_u16_update_data_total_packnum     
+080100d2  g_u16_update_data_crc               
+080100d4  g_u8_update_sta                     
+080100d6  pack_seq                            
+080100d8  pack_seq_old                        
+080100da  g_u16_image_flash_crc               
+080100dc  MrdrRealtimeTm                      
+080100f2  g_u16_image_m_crc                   
+08010108  MrdrSystMs                          
+08010110  MrdrSignalPower                     
+08010118  adc_voltage                         
+08010128  g_buf_B1553_station_pos_cmd         
+08010138  timebroadcast_buf                   
+08010147  buf_fpga_test                       
+08010154  _lock                               
+08010158  _unlock                             
+08010164  g_u16_buf_B1553_update_cmd          
+0801016c  converter_data                      
+08010170  errno                               
+08010178  _sys_memory                         
+08025800  resetEntry                          
+08025820  be16_to_float_tc                    
+08025850  MrEnqueue                           
+080258bc  MrDequeue                           
+08025928  MrRadioParse                        
+08025c98  MrCollectParse                      
+08025cfc  MrTmFrame                           
+08025d5c  MrRealtimeTmCreate                  
+08025f18  MrRequestTmCreate                   
+080260f4  MrRealtimeTmFetch                   
+0802612c  MrRequestTmFetch                    
+08026164  MrFetchTm                           
+080261b8  MrTmUserUpdate                      
+08026670  MrEngCtrlFrame                      
+08026764  MrTcWlimTmk9085                     
+080267f0  GSPP_checksum_Fpga_Ctrl             
+08026878  fpga_ctrl_cmd                       
+08026adc  MrTcParse                           
+080292cc  MrEpochTimeAlign                    
+08029498  MrRsta_i                            
+080295fc  MrPointVecCal                       
+08029a84  MrPointAngCal                       
+08029c7c  MrCtrlCmdCal_backup                 
+0802a220  MrCtrlCmdCal                        
+0802a4f4  MrCtrlCmdPol                        
+0802ab04  MrRecSearch                         
+0802b6cc  MrPolZeroCal                        
+0802b7c4  MrFetchModeStage                    
+0802b7e8  SmuMainAfter_eng_close_open_loop    
+0802be64  adc_to_voltage                      
+0802beb4  process_fpga_uart_data              
+0802c064  MrModeCached                        
+0802c078  MrPerRunInit                        
+0802c150  MrModeNone                          
+0802c2e8  MrModeProTrack                      
+0802cbb4  MrModeAutoTrack                     
+0802cf88  MrModeAntExpand                     
+0802d4a8  MrModeAntPack                       
+0802d728  MrModeKeep                          
+0802d7ac  MrModeZero                          
+0802dbd4  emif_1553B_read                     
+0802dc04  emif_1553B_write                    
+0802dc3c  fpga_1553B_read_mem                 
+0802dc58  fpga_1553B_read_mem_block_test      
+0802dcc4  send_time_to_fpga                   
+0802dda8  send_data_to_bc                     
+0802e00c  rt_isr                              
+0802e5a4  sub_addr_ctrl_config                
+0802e744  init_1553B                          
+0802e970  tc_proc                             
+0802f128  B1553_tc_Enqueue                    
+0802f20c  B1553_tc_Dequeue                    
+0802f358  emif_update_raw_crc                 
+0802f4c4  tctm_data_init                      
+0802fb60  Byte2EqualUint16                    
+0802fb94  Uint16EqualByte2                    
+0802fc00  Byte2EqualInt16                     
+0802fc34  Int16EqualByte2                     
+0802fca0  Byte4EqualUint32                    
+0802fcf0  Uint32EqualByte4                    
+0802fd5c  Byte8EqualUint64                    
+0802fde4  Uint64EqualByte8                    
+0802fe58  Byte4CopySingle                     
+0802fe90  SingleCopyByte4                     
+0802fec0  Byte8CopyDbl                        
+0802ff00  DblCopyByte8                        
+0802ff30  ModuleVec                           
+0802ffcc  DblSign                             
+08030044  DblEqual                            
+08030088  SingleIsNaN                         
+080300d4  SingleIsInf                         
+08030120  SingleIsNor                         
+0803016c  SingleArrIsNor                      
+080301dc  DblIsNor                            
+08030234  DblArrIsNor                         
+080302ac  SingleIsZero                        
+08030308  SingleArrIsZero                     
+08030380  DblIsZero                           
+0803041c  DblArrIsZero                        
+0803048c  QuatMulQuat                         
+080305d4  QuatConvMatrix                      
+08030820  matrixConvQuat                      
+08030a24  QuatNormal                          
+08030bb4  VecNormal                           
+08030c6c  Matrix33MulVec3                     
+08030d64  MainRange                           
+08030f44  Vec3LimitRange                      
+08030ffc  DblLimitRange                       
+0803106c  DblLimitRange_Track                 
+080310ec  orb2rv                              
+08031580  MatrixTranspose                     
+08031638  GSPP_checksum                       
+080316c8  GSPP_checksum_Fpga                  
+0803174c  obdc_bb_relay_uart_parser           
+080317a0  fpga_route_recv                     
+0803181c  fpga_uart_recv_parser               
+08031988  copy_array                          
+080319ac  yc_fpga_send                        
+08031a60  xy_motor_init                       
+08031c60  fpga_internal_uart_recv             
+08031eb8  SmuMainBefore                       
+08031f7c  readMram1_setFaiThetaZero           
+0803204c  fpga_tc_18b20_id_init               
+080320b8  thread_1                            
+08032480  rtiNotification                     
+080327f4  gioNotification                     
+08032858  main                                
+08032af8  mram_data_write                     
+08032b20  mram_data_write_all_area            
+08032b84  mram_data_read                      
+08032bac  mram_data_read_and_tmr              
+08032e80  read_mram_data_to_str_init          
+08033ca8  sciInit                             
+0803404c  sciSetFunctional                    
+0803406c  sciSetBaudrate                      
+08034108  sciIsTxReady                        
+08034124  sciSendByte                         
+08034154  sciSend                             
+080342b8  sciIsRxReady                        
+080342d4  sciIsIdleDetected                   
+080342f0  sciRxError                          
+08034320  sciReceiveByte                      
+0803434c  sciReceive                          
+0803445c  sciEnableLoopback                   
+08034490  sciDisableLoopback                  
+080344ac  sciEnableNotification               
+08034544  sciDisableNotification              
+080345dc  sciEnterResetState                  
+080345fc  sciExitResetState                   
+0803461c  sci1GetConfigValue                  
+08034774  sci2GetConfigValue                  
+080348cc  sci3GetConfigValue                  
+08034a24  sci4GetConfigValue                  
+08034ca4  __TI_printfi                        
+08035c50  __YHRAD_2PI                         
+08035ccc  __YHEulToDcm                        
+08036150  __YHDcmXDcm                         
+0803627c  __YHPrecession                      
+080363e8  __YHNutation                        
+080367c4  __YHRotation                        
+080368e8  __YHPoleWander                      
+08036950  __YHInlToFixDcm                     
+08036b68  save_image_to_mram                  
+08036c50  rs422_image_recv                    
+08036d54  rs422_image_proc                    
+08037404  mcu_update                          
+080378d0  Data_checksum                       
+08037960  combine_time_parts                  
+080379fc  split_double_to_uint32              
+08037a60  be16_to_float                       
+08037a90  assign_attitude_data                
+08037d50  tm_slow_packed                      
+080380b8  tm_fast_packed                      
+08038504  hetInit                             
+08038688  pwmStart                            
+080386bc  pwmStop                             
+080386f0  pwmSetDuty                          
+08038840  pwmSetSignal                        
+080389f0  pwmGetSignal                        
+08038ad0  pwmEnableNotification               
+08038b18  pwmDisableNotification              
+08038b48  edgeResetCounter                    
+08038b74  edgeGetCounter                      
+08038ba0  edgeEnableNotification              
+08038bdc  edgeDisableNotification             
+08038c1c  capGetSignal                        
+08038cf4  hetResetTimestamp                   
+08038d10  hetGetTimestamp                     
+08038d28  het1GetConfigValue                  
+08038eb8  het2GetConfigValue                  
+080390d4  muxInit                             
+08039a8c  setupPLL                            
+08039aec  trimLPO                             
+08039b60  setupFlash                          
+08039ba0  periphInit                          
+08039c54  mapClocks                           
+08039d80  systemInit                          
+08039df8  systemPowerDown                     
+08039e28  getResetSource                      
+08039f50  systemGetConfigValue                
+0803a380  customTrimLPO                       
+0803a424  vimInit                             
+0803a4f8  vimChannelMap                       
+0803a59c  vimEnableInterrupt                  
+0803a764  vimDisableInterrupt                 
+0803a810  vimGetConfigValue                   
+0803ad6c  __kernel_rem_pio2                   
+0803b4ec  esmInit                             
+0803b648  esmError                            
+0803b664  esmEnableError                      
+0803b68c  esmEnableErrorUpper                 
+0803b6a8  esmDisableError                     
+0803b6d0  esmDisableErrorUpper                
+0803b6ec  esmTriggerErrorPinReset             
+0803b6fc  esmActivateNormalOperation          
+0803b70c  esmEnableInterrupt                  
+0803b734  esmEnableInterruptUpper             
+0803b750  esmDisableInterrupt                 
+0803b778  esmDisableInterruptUpper            
+0803b794  esmSetInterruptLevel                
+0803b808  esmSetInterruptLevelUpper           
+0803b848  esmClearStatus                      
+0803b888  esmClearStatusUpper                 
+0803b8ac  esmClearStatusBuffer                
+0803b8c8  esmSetCounterPreloadValue           
+0803b8e8  esmGetStatus                        
+0803b96c  esmGetStatusUpper                   
+0803b9b4  esmGetStatusBuffer                  
+0803b9dc  esmEnterSelfTest                    
+0803ba64  esmSelfTestStatus                   
+0803bab4  esmGetConfigValue                   
+0803bc78  rtiInit                             
+0803bd6c  rtiStartCounter                     
+0803bd9c  rtiStopCounter                      
+0803bdcc  rtiResetCounter                     
+0803be38  rtiSetPeriod                        
+0803be64  rtiGetPeriod                        
+0803be90  rtiGetCurrentTick                   
+0803bf28  dwdInit                             
+0803bf54  dwwdInit                            
+0803bfa0  dwwdGetCurrentDownCounter           
+0803bfb8  dwdCounterEnable                    
+0803bfd4  dwdSetPreload                       
+0803bff4  dwdReset                            
+0803c01c  dwdGenerateSysReset                 
+0803c044  IsdwdKeySequenceCorrect             
+0803c07c  dwdGetStatus                        
+0803c0b4  dwdClearFlag                        
+0803c0d0  dwdGetViolationStatus               
+0803c15c  rtiEnableNotification               
+0803c188  rtiDisableNotification              
+0803c1a8  rtiGetConfigValue                   
+0803c34c  emif_fpga_read                      
+0803c37c  emif_fpga_write                     
+0803c3b4  emif_fpga_32_read                   
+0803c428  emif_fpga_32_write                  
+0803c4a4  euart_init                          
+0803c5d0  euart_rxfifo_len                    
+0803c5f8  euart_recv                          
+0803c6c8  euart_send                          
+0803c7b8  fpga_send                           
+0803c854  cos                                 
+0803c854  cosl                                
+0803cd28  sin                                 
+0803cd28  sinl                                
+0803d1f8  gioInit                             
+0803d2c8  gioSetDirection                     
+0803d2e8  gioSetBit                           
+0803d338  gioSetPort                          
+0803d358  gioGetBit                           
+0803d380  gioGetPort                          
+0803d398  gioToggleBit                        
+0803d3f0  gioEnableNotification               
+0803d458  gioDisableNotification              
+0803d4c0  gioGetConfigValue                   
+0803d67c  lib_crc16                           
+0803d73c  crc16_emif_unaligned                
+0803d92c  copy_unaligned_data                 
+0803d9c8  check_data                          
+0803da7c  _coreInitRegisters_                 
+0803db88  _coreInitStackPointer_              
+0803dbd4  _getCPSRValue_                      
+0803dbdc  _gotoCPUIdle_                       
+0803dbf4  _coreEnableVfp_                     
+0803dc0c  _coreEnableEventBusExport_          
+0803dc1c  _coreDisableEventBusExport_         
+0803dc2c  _coreEnableIrqVicOffset_            
+0803dc3c  _coreGetDataFault_                  
+0803dc44  _coreClearDataFault_                
+0803dc50  _coreGetInstructionFault_           
+0803dc58  _coreClearInstructionFault_         
+0803dc64  _coreGetDataFaultAddress_           
+0803dc6c  _coreClearDataFaultAddress_         
+0803dc78  _coreGetInstructionFaultAddress_    
+0803dc80  _coreClearInstructionFaultAddress_  
+0803dc8c  _coreGetAuxiliaryDataFault_         
+0803dc94  _coreClearAuxiliaryDataFault_       
+0803dca0  _coreGetAuxiliaryInstructionFault_  
+0803dca8  _coreClearAuxiliaryInstructionFault_
+0803dcb4  _disable_IRQ_interrupt_             
+0803dcbc  _enable_IRQ_interrupt_              
+0803dcc4  _enable_interrupt_                  
+0803dccc  _esmCcmErrorsClear_                 
+0803dd54  _memInit_                           
+0803dd88  _checkMemInitOn_                    
+0803dda8  _cacheEnable_                       
+0803ddec  _cacheDisable_                      
+0803de10  _dCacheInvalidate_                  
+0803de24  _iCacheInvalidate_                  
+0803de38  __TI_PINIT_Base                     
+0803de3c  __TI_PINIT_Limit                    
+0803de40  vimECCErrorHandler                  
+0803e17c  emif_SDRAMInit                      
+0803e180  emif_ASYNC1Init                     
+0803e1d0  emif_ASYNC2Init                     
+0803e220  emif_ASYNC3Init                     
+0803e270  emifGetConfigValue                  
+0803e3c8  emif_SDRAM_StartupInit              
+0803e478  fmod                                
+0803e478  fmodl                               
+0803ea40  sciDisplayText                      
+0803eaa0  sci_vprintf                         
+0803eb0c  sci_printf                          
+0803eb54  hexDump                             
+0803ed14  __aeabi_uldivmod                    
+0803efc8  MrSimCloseLoop                      
+0803efcc  DebugRadioTransfer                  
+0803f260  atan2                               
+0803f260  atan2l                              
+0803f6f8  atan                                
+0803f6f8  atanl                               
+0803f8f0  MrSystUpdate                        
+0803f92c  MrSignalPowerUpdate                 
+0803f94c  MrCollectUpdate                     
+0803f980  MrProTrackCmdAng                    
+0803f9b4  MrEngOutFetch                       
+0803f9d0  MrMain                              
+0803fad8  esmGroup1Notification               
+0803faec  esmGroup2Notification               
+0803fb00  esmGroup3Notification               
+0803fb10  dmaGroupANotification               
+0803fb38  canErrorNotification                
+0803fb4c  canStatusChangeNotification         
+0803fb60  canMessageNotification              
+0803fb74  dccNotification                     
+0803fb9c  i2cNotification                     
+0803fbb0  sciNotification                     
+0803fbc4  spiNotification                     
+0803fbd8  spiEndNotification                  
+0803fbe8  pwmNotification                     
+0803fc00  edgeNotification                    
+0803fc14  hetNotification                     
+0803fc28  crcNotification                     
+0803fc3c  etpwmNotification                   
+0803fc4c  etpwmTripNotification               
+0803fc60  eqepNotification                    
+0803fc74  epcCAMFullNotification              
+0803fc78  epcFIFOFullNotification             
+0803fc88  aligned_alloc                       
+0803fc88  memalign                            
+0803fe20  __aeabi_memcpy                      
+0803fe20  __aeabi_memcpy4                     
+0803fe20  __aeabi_memcpy8                     
+0803fe20  memcpy                              
+0803ffa0  esmHighInterrupt                    
+08040118  free                                
+0804052c  floor                               
+0804052c  floorl                              
+08040668  ceil                                
+08040668  ceill                               
+0804079c  fmin                                
+0804079c  fminl                               
+080408cc  fmax                                
+080408cc  fmaxl                               
+080409f4  ldexp                               
+080409f4  ldexpl                              
+080409f4  scalbn                              
+080409f4  scalbnl                             
+08040c2c  rtiGetMyTick                        
+08040c7c  rtiDelay_ms                         
+08040cd4  rtiDelay_us                         
+08040d38  modf                                
+08040d38  modfl                               
+08040edc  __kernel_cos                        
+08040fa0  __kernel_sin                        
+08041054  __aeabi_memclr                      
+08041054  __aeabi_memclr4                     
+08041054  __aeabi_memclr8                     
+08041058  __aeabi_memset                      
+08041058  __aeabi_memset4                     
+08041058  __aeabi_memset8                     
+08041064  memset                              
+080411b4  rtiCompare0Interrupt                
+08041200  rtiCompare1Interrupt                
+080412ec  gioHighLevelInterrupt               
+08041384  __TI_decompress_lzss                
+08041414  frexp                               
+08041414  frexpl                              
+080414a0  atoi                                
+08041524  __TI_ltoa                           
+080415a4  __aeabi_d2ulz                       
+08041694  __TI_auto_init_nobinit_nopinit      
+080416fc  vsnprintf                           
+08041824  _c_int00                            
+08041878  __aeabi_idiv                        
+08041878  __aeabi_idivmod                     
+080418cc  __aeabi_uidiv                       
+080418cc  __aeabi_uidivmod                    
+0804195c  my_usleep                           
+0804199c  __aeabi_ul2d                        
+080419dc  sqrt                                
+080419dc  sqrtl                               
+08041a44  memccpy                             
+08041aa0  strchr                              
+08041ac8  __aeabi_llsl                        
+08041aec  __aeabi_llsr                        
+08041b10  wcslen                              
+08041b34  strlen                              
+08041b54  copysign                            
+08041b54  copysignl                           
+08041b70  __TI_decompress_none                
+08041b84  __TI_zero_init                      
+08041b94  __aeabi_errno_addr                  
+08041ba0  malloc                              
+08041bac  C$$EXIT                             
+08041bac  abort                               
+08041bb4  _nop                                
+08041bb8  phantomInterrupt                    
+08041bbc  __aeabi_idiv0                       
+08041bbc  __aeabi_ldiv0                       
+08042608  _ctypes_                            
+08042c80  __TI_static_base__                  
+08042edc  __TI_Handler_Table_Base             
+08042ee8  __TI_Handler_Table_Limit            
+08042ef0  __TI_CINIT_Base                     
+08042f00  __TI_CINIT_Limit                    
+ffffffff  __TI_pprof_out_hndl                 
+ffffffff  __TI_prof_data_size                 
+ffffffff  __TI_prof_data_start                
+ffffffff  __binit__                           
+ffffffff  __c_args__                          
+ffffffff  binit                               
+UNDEFED   SHT$$INIT_ARRAY$$Base               
+UNDEFED   SHT$$INIT_ARRAY$$Limit              
+UNDEFED   _system_post_cinit                  
+
+[511 symbols]
